@@ -3,6 +3,8 @@ export const TABS = [
   ["Node.js", "#a8c8ff"],
   ["DevOps", "#ffc9a8"],
   ["Writing", "#c9f0b8"],
+  ["Reding", "#c9f0b9"],
+
 ];
 
 export const TOPICS = ["Node.js", "DevOps", "Writing","Testing"];
