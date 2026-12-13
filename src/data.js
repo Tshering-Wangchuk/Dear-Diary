@@ -5,7 +5,7 @@ export const TABS = [
   ["Writing", "#c9f0b8"],
 ];
 
-export const TOPICS = ["Node.js", "DevOps", "Writing"];
+export const TOPICS = ["Node.js", "DevOps", "Writing","Testing"];
 
 // s = status ("published" | "private"), k = kept (0/1), w2 = washi tape colour
 export const INITIAL_ENTRIES = [
